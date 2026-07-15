@@ -106,8 +106,8 @@ public class BookServlet extends HttpServlet {
 
 Connection con = DriverManager.getConnection(
     "jdbc:postgresql://aws-1-ap-south-1.pooler.supabase.com:5432/postgres?sslmode=require&connectTimeout=10",
-                    "postgres.yinugzcyghnuakdxpmyb",
-                    "Riju505@0404"
+                    "postgres.meefdguixpuygxmjcqsz",
+                    "Raunak@1234#"
 );
 
 
